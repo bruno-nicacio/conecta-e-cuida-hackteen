@@ -38,8 +38,6 @@ Projeto desenvolvido no TeenTech Hackaton, com protótipo navegável no Figma, p
 
 - **Protótipo (Figma):** https://www.figma.com/proto/fZuOhddeNveqRLoJ0sKh40/Conecta-e-Cuida
 - **Pitch (Canva):** https://canva.link/bd91a2uk2qosx22
-- Pasta do projeto no Drive: https://drive.google.com/drive/folders/1OEWD2FuLxqZnUhf8QUd7dxmXqmTxSW2j
-- Cartão no Trello (quadro Arquivos): https://trello.com/c/eY0lJHje
 - LinkedIn (projetos): https://www.linkedin.com/in/bruno-nicacio/
 
 <!-- Pendências: foto/imagem do projeto, período, colocação, demais contribuidores e postagem específica no LinkedIn a confirmar. -->
