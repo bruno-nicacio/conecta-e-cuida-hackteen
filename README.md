@@ -20,7 +20,6 @@ Projeto desenvolvido no TeenTech Hackaton, com protótipo navegável no Figma, p
 ## Contribuidores
 
 - Bruno Nicácio
-- (demais integrantes a confirmar nas fontes)
 
 ## Ferramentas utilizadas
 
